@@ -1,7 +1,7 @@
 {
-  "title": "Temporal ontology completion across historical releases: data, code and results",
+  "title": "How ontologies actually change: data, code and results",
   "upload_type": "software",
-  "description": "Materials for the article <i>Learning and Reasoning for Temporal Ontology Completion: Cross-Ontology Transfer Across Historical Releases</i>: the snapshot list with release dates, sources and checksums, the derived data, the study protocols, all code, the model outputs (rank files and suggestion lists) and the analysis scripts that reproduce every number, table and figure of the article.",
+  "description": "Materials for the article <i>How Ontologies Actually Change: Learning and Reasoning for Real Edits in 41 OBO Ontologies</i>: the snapshot list with release dates, sources and checksums, the derived data, the study protocols, all code, the model outputs (rank files, suggestion lists and language-model answers) and the analysis scripts that reproduce every number, table and figure of the article.",
   "creators": [
     {
       "name": "Ballout, Ali",
@@ -10,6 +10,16 @@
     }
   ],
   "license": "MIT",
-  "keywords": ["ontology evolution", "ontology completion", "subsumption prediction", "temporal evaluation", "learning to rank", "graph neural networks", "description logic reasoning", "OBO Foundry"],
-  "version": "1.0.0"
+  "keywords": [
+    "ontology evolution",
+    "ontology completion",
+    "concept placement",
+    "OBO Foundry",
+    "learning to rank",
+    "graph neural networks",
+    "description logic reasoning",
+    "large language models",
+    "benchmark"
+  ],
+  "version": "1.1.0"
 }

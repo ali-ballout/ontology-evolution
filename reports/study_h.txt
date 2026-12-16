@@ -1,0 +1,53 @@
+== Study H: language models reordering the tuned ranker's top 20
+  queries with a correct class: 7403
+  Haiku 4.5: succeeded 1.000; answers with a valid number 0.999
+  Opus 4.6: succeeded 1.000; answers with a valid number 0.999
+  Haiku 5.5: succeeded 1.000; answers with a valid number 0.960
+
+== (3) Reciprocal rank per bin, mean over ontologies with >= 10 queries (ranker, then each model)
+  2019 A 1y : ranker 0.169, Haiku 4.5 0.331, Opus 4.6 0.415, Haiku 5.5 0.309 (12 ontologies, 335 queries)
+  2019 A 2y : ranker 0.220, Haiku 4.5 0.335, Opus 4.6 0.361, Haiku 5.5 0.314 (11 ontologies, 288 queries)
+  2019 B 1y : ranker 0.481, Haiku 4.5 0.626, Opus 4.6 0.636, Haiku 5.5 0.608 (21 ontologies, 532 queries)
+  2019 B 2y : ranker 0.417, Haiku 4.5 0.577, Opus 4.6 0.637, Haiku 5.5 0.552 (19 ontologies, 505 queries)
+  2021 A 1y : ranker 0.200, Haiku 4.5 0.302, Opus 4.6 0.313, Haiku 5.5 0.280 (12 ontologies, 319 queries)
+  2021 A 2y : ranker 0.144, Haiku 4.5 0.282, Opus 4.6 0.298, Haiku 5.5 0.247 (8 ontologies, 247 queries)
+  2021 B 1y : ranker 0.471, Haiku 4.5 0.644, Opus 4.6 0.660, Haiku 5.5 0.621 (20 ontologies, 552 queries)
+  2021 B 2y : ranker 0.391, Haiku 4.5 0.613, Opus 4.6 0.647, Haiku 5.5 0.609 (19 ontologies, 504 queries)
+  2023 A 1y : ranker 0.241, Haiku 4.5 0.336, Opus 4.6 0.357, Haiku 5.5 0.328 (9 ontologies, 723 queries)
+  2023 A 2y : ranker 0.172, Haiku 4.5 0.332, Opus 4.6 0.353, Haiku 5.5 0.270 (9 ontologies, 260 queries)
+  2023 A 3y+: ranker 0.133, Haiku 4.5 0.296, Opus 4.6 0.353, Haiku 5.5 0.307 (11 ontologies, 632 queries)
+  2023 B 1y : ranker 0.482, Haiku 4.5 0.619, Opus 4.6 0.661, Haiku 5.5 0.586 (14 ontologies, 828 queries)
+  2023 B 2y : ranker 0.474, Haiku 4.5 0.613, Opus 4.6 0.631, Haiku 5.5 0.589 (17 ontologies, 441 queries)
+  2023 B 3y+: ranker 0.393, Haiku 4.5 0.549, Opus 4.6 0.554, Haiku 5.5 0.518 (15 ontologies, 1237 queries)
+
+== (1) Gain over the ranker on edits made after the training data of Haiku 4.5 and Opus 4.6 (2023, 3y+)
+  A Haiku 4.5 rr: +0.162, CI +0.132..+0.195, wins 11/11
+  A Haiku 4.5 h1: +0.136, CI +0.095..+0.177, wins 10/11
+  A Haiku 4.5 h5: +0.249, CI +0.210..+0.290, wins 11/11
+  A Opus 4.6  rr: +0.219, CI +0.163..+0.278, wins 11/11
+  A Opus 4.6  h1: +0.191, CI +0.126..+0.259, wins 10/11
+  A Opus 4.6  h5: +0.315, CI +0.263..+0.365, wins 11/11
+  A Haiku 5.5 rr: +0.174, CI +0.145..+0.203, wins 11/11
+  A Haiku 5.5 h1: +0.136, CI +0.111..+0.164, wins 11/11
+  A Haiku 5.5 h5: +0.276, CI +0.224..+0.328, wins 11/11
+  B Haiku 4.5 rr: +0.155, CI +0.100..+0.217, wins 14/15
+  B Haiku 4.5 h1: +0.198, CI +0.115..+0.292, wins 13/15
+  B Haiku 4.5 h5: +0.085, CI +0.050..+0.122, wins 13/15
+  B Opus 4.6  rr: +0.161, CI +0.096..+0.232, wins 13/15
+  B Opus 4.6  h1: +0.210, CI +0.120..+0.313, wins 13/15
+  B Opus 4.6  h5: +0.094, CI +0.046..+0.143, wins 11/15
+  B Haiku 5.5 rr: +0.125, CI +0.071..+0.177, wins 13/15
+  B Haiku 5.5 h1: +0.157, CI +0.086..+0.226, wins 13/15
+  B Haiku 5.5 h5: +0.064, CI +0.017..+0.110, wins 11/15
+
+== (2) Memorisation test at 2023: (Haiku 5.5 gain - Haiku 4.5 gain) on 3y+ minus the same on 1y (primary)
+  A: difference on 3y+ -0.001, on 1y +0.001; memorisation estimate -0.002, CI -0.047..+0.041 (10 ontologies)
+  B: difference on 3y+ -0.041, on 1y -0.041; memorisation estimate +0.000, CI -0.021..+0.022 (11 ontologies)
+
+== Secondary: each model's gain on 3y+ minus its gain on 1y (2023)
+  A Haiku 4.5: gain on 3y+ +0.150, on 1y +0.132, difference +0.018, CI -0.087..+0.132 (10 ontologies)
+  A Opus 4.6 : gain on 3y+ +0.199, on 1y +0.178, difference +0.021, CI -0.138..+0.184 (10 ontologies)
+  A Haiku 5.5: gain on 3y+ +0.148, on 1y +0.133, difference +0.016, CI -0.126..+0.165 (10 ontologies)
+  B Haiku 4.5: gain on 3y+ +0.178, on 1y +0.142, difference +0.036, CI -0.011..+0.088 (11 ontologies)
+  B Opus 4.6 : gain on 3y+ +0.191, on 1y +0.187, difference +0.004, CI -0.074..+0.075 (11 ontologies)
+  B Haiku 5.5: gain on 3y+ +0.137, on 1y +0.100, difference +0.037, CI -0.012..+0.086 (11 ontologies)

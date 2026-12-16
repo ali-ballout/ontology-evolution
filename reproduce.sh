@@ -11,9 +11,11 @@ python3 code/analysis/analyze_d.py                         > reports/study_d.txt
 python3 code/analysis/hermit_agreement.py                  > reports/study_d_hermit_check.txt
 python3 code/analysis/analyze_e.py                         > reports/study_e.txt
 python3 code/analysis/analyze_f.py                         > reports/study_f.txt
+python3 code/analysis/analyze_g.py                         > reports/study_g.txt
+python3 code/analysis/analyze_h.py                         > reports/study_h.txt
 python3 code/analysis/audit_dependence.py                  > reports/dependence_audit.txt
 python3 code/deletion/summary_grouped.py                   > reports/deletion_grouped.txt
 python3 code/deletion/crossencoder_summary.py hard         > reports/crossencoder_hard.txt
 python3 code/deletion/crossencoder_summary.py random       > reports/crossencoder_random.txt
-python3 code/analysis/figures.py                           > /dev/null
+python3 code/analysis/figures_rq.py                        > /dev/null
 echo "reports written to reports/"
